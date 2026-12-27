@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#102a26">
+<title>Xóm Lầy Đại Chiến</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<header class="topbar"><div class="brand"><span class="brand-mark">🏘️</span><div><b>XÓM LẦY</b><small>ĐẠI CHIẾN</small></div></div><div class="top-right"><span class="chip">🇻🇳 BẢN DEMO 1.0</span><button id="soundBtn" class="icon-btn" aria-label="Bật tắt âm thanh">🔊</button></div></header>
+<main>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">MỘT NGÀY KHÔNG YÊN Ở XÓM</div><h1>Đại náo<br><em>xóm mình!</em></h1><p>Chạy vòng quanh xóm, gom đồ ăn vặt, giúp bà Tám và né mấy pha báo đời. Đơn giản vậy thôi, mà coi chừng té!</p><div class="hero-actions"><button id="startBtn" class="primary">▶ VÀO XÓM NGAY</button><button id="howBtn" class="secondary">CÁCH CHƠI</button></div><div class="best-line">🏆 Kỷ lục của bạn: <b id="bestScore">0</b> điểm</div></div><div class="hero-art"><div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div><div class="house h1"><i></i><span></span></div><div class="house h2"><i></i><span></span></div><div class="palm">🌴</div><div class="hero-person">🧢</div><div class="road"></div><div class="art-sign">HẺM 12<br><small>VUI LÀ CHÍNH</small></div></div></section>
+<section class="game-section" id="gameSection"><div class="game-head"><div><div class="eyebrow">KHU VỰC ĐANG CHƠI</div><h2>Hẻm nhỏ, chuyện lớn</h2></div><div class="stats"><div><small>ĐIỂM</small><b id="score">000</b></div><div><small>ĐỒ ĂN</small><b id="snacks">0/8</b></div><div><small>THỜI GIAN</small><b id="time">60s</b></div></div></div>
+<div class="game-wrap"><canvas id="game" width="960" height="540" aria-label="Game Xóm Lầy Đại Chiến"></canvas><div class="overlay" id="overlay"><div class="overlay-card"><div class="overlay-emoji" id="overlayEmoji">🛵</div><h3 id="overlayTitle">Xóm đang chờ mày!</h3><p id="overlayText">Thu thập 8 món ăn vặt trong 60 giây. Nhớ né mấy chướng ngại vật nha!</p><button id="overlayBtn" class="primary">BẮT ĐẦU CHƠI</button></div></div></div>
+<div class="game-controls"><div class="control-hint"><b>⌨️ Máy tính:</b> WASD hoặc phím mũi tên để di chuyển</div><div class="touch-pad"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div></div><div class="control-hint"><b>📱 Điện thoại:</b> dùng cụm nút điều khiển</div></div>
+</section>
+<section class="mission-grid"><article class="info-card"><div class="card-icon">🎯</div><div><small>NHIỆM VỤ HÔM NAY</small><h3>Đói bụng thì đi nhặt đồ</h3><p>Gom đủ 8 món: bánh mì, trà đá, xoài lắc và vài món bất ngờ.</p></div></article><article class="info-card"><div class="card-icon">🧓</div><div><small>NHÂN VẬT TRONG XÓM</small><h3>Bà Tám hóng chuyện</h3><p>Đứng đầu hẻm, biết tuốt mọi chuyện. Đừng để bà bắt gặp lúc đang phá phách!</p></div></article><article class="info-card"><div class="card-icon">🛵</div><div><small>CẨN THẬN</small><h3>Xe máy và chậu cây</h3><p>Va vào chướng ngại vật sẽ mất thời gian. Chơi khôn một chút!</p></div></article></section>
+</main><footer>Được làm bằng ❤️ và một chút sự hỗn loạn của xóm Việt Nam. <span>© Xóm Lầy Đại Chiến</span></footer>
+</div><dialog id="howDialog"><button class="close" id="closeHow">✕</button><div class="eyebrow">HƯỚNG DẪN TÂN BINH</div><h2>Cách chơi siêu dễ</h2><ul><li>Di chuyển bằng <b>WASD</b>, phím mũi tên hoặc các nút trên màn hình.</li><li>Nhặt đủ <b>8 món ăn vặt</b> để hoàn thành nhiệm vụ.</li><li>Né xe máy và chậu cây. Đụng trúng sẽ bị chậm lại.</li><li>Mỗi món ăn vặt được <b>10 điểm</b>. Cố lập kỷ lục mới!</li></ul><button class="primary" id="gotIt">HIỂU RỒI, CHƠI THÔI</button></dialog>
+<script src="game.js"></script>
+</body></html>
